@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dory-engram"
+version = "0.1.0"
+description = "Dory2.0 4B (llama.cpp CUDA) with Engramer sparse fact memory"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "safetensors>=0.4.3",
+    "engramer @ git+https://github.com/Summer110622/Engramer.git@571a5c7bf63b3034246ba0175c80f2986ef4e680",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

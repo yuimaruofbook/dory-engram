@@ -1,0 +1,23 @@
+[
+  {"name":"security-review","when":"セキュリティ|脆弱性|\\bsecurity\\b|vulnerab|(認証|ログイン|決済|パスワード).*(実装|コード|レビュー|確認)"},
+  {"name":"accessibility","when":"アクセシビリティ|スクリーンリーダー|accessib|\\ba11y\\b|\\bwcag\\b"},
+  {"name":"ui-ux-pro-max","when":"\\bui\\b|\\bux\\b|デザイン|配色|レイアウト|フォント|ランディングページ|ダッシュボード|(ウェブ|web|ホーム)\\s*(サイト|ページ).*(作|改善|直|修正)|(画面|ボタン|フォーム).*(作|改善|見た目|直|修正)|\\bcss\\b|tailwind|landing page|dashboard|web ?(site|page) (design|layout)"},
+  {"name":"python-testing","when":"pytest|(python|\\.py\\b).*(テスト|\\btests?\\b)|(テスト|\\btests?\\b).*(python|\\.py\\b)"},
+  {"name":"react-patterns","when":"\\breact\\b|\\.[jt]sx\\b"},
+  {"name":"typescript-patterns","when":"typescript|\\.ts\\b"},
+  {"name":"rust-patterns","when":"\\brust\\b|\\.rs\\b|\\bcargo\\b"},
+  {"name":"cpp-coding-standards","when":"c\\+\\+|\\.(cpp|cc|hpp)\\b"},
+  {"name":"dotnet-patterns","when":"c#|\\.net\\b|\\.cs\\b|\\bcsharp\\b"},
+  {"name":"godot-patterns","when":"\\bgodot\\b|gdscript|\\.gd\\b"},
+  {"name":"python-patterns","when":"\\bpython\\b|\\.py\\b"},
+  {"name":"postgres-patterns","when":"postgres"},
+  {"name":"api-design","when":"\\bapi\\b.*(設計|design)|(設計|design).*\\bapi\\b|\\brest\\s*api\\b|エンドポイント"},
+  {"name":"backend-patterns","when":"バックエンド|サーバーサイド|\\bbackend\\b"},
+  {"name":"error-handling","when":"エラー処理|例外処理|エラーハンドリング|error handling"},
+  {"name":"seo","when":"\\bseo\\b|検索順位|メタディスクリプション"},
+  {"name":"market-research","when":"市場調査|競合(調査|分析)|market research|competitive analysis"},
+  {"name":"article-writing","when":"(記事|ブログ|チュートリアル|ニュースレター).*(書|執筆|作|直)|write (an?|the) (article|blog|tutorial|newsletter)"},
+  {"name":"architecture-decision-records","when":"\\badr\\b|設計判断.*(記録|残)|architecture decision"},
+  {"name":"codebase-onboarding","when":"(コードベース|リポジトリ|プロジェクト).*(把握|理解|全体像|構成を(説明|教))|codebase (overview|onboarding)"},
+  {"name":"coding-standards","when":"リファクタ|コードレビュー|コーディング規約|命名規則|refactor|code review"}
+]

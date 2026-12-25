@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>Dory</title>
+<link rel="stylesheet" href="app.css">
+<body>
+<nav id="side" aria-label="セッション">
+  <button id="new" class="wide"><i data-icon="plus"></i>新しいセッション<kbd>Ctrl N</kbd></button>
+  <label class="search"><i data-icon="search"></i><input id="filter" type="search" placeholder="セッションを検索" aria-label="セッションを検索"></label>
+  <div id="sessions"></div>
+  <div id="places" role="group" aria-label="管理">
+    <button class="wide" data-page="skills"><i data-icon="skill"></i>スキル</button>
+    <button class="wide" data-page="mcp"><i data-icon="plug"></i>MCPサーバー</button>
+    <button class="wide" data-page="rules"><i data-icon="text"></i>指示と事実</button>
+    <button class="wide" data-page="settings"><i data-icon="gear"></i>設定<kbd>Ctrl ,</kbd></button>
+  </div>
+</nav>
+<main>
+  <header>
+    <button class="icon" id="toggle-side" title="サイドバー (Ctrl+B)" aria-label="サイドバー"><i data-icon="sidebar"></i></button>
+    <input id="title" aria-label="セッション名" spellcheck="false" maxlength="80">
+    <button class="quiet" id="palette-open" title="コマンドパレット">コマンド<kbd>Ctrl K</kbd></button>
+    <button class="quiet" id="changes-open" title="変更 (Ctrl+Shift+D)"></button>
+    <button class="icon" id="toggle-pane" title="右ペイン (Ctrl+Shift+E)" aria-label="右ペイン"><i data-icon="pane"></i></button>
+  </header>
+  <div id="log" tabindex="-1"></div>
+  <section id="page" hidden></section>
+  <div id="dock">
+    <div id="ask" role="alertdialog" aria-label="承認" hidden></div>
+    <div id="queue"></div>
+    <form id="composer">
+      <div id="menu" role="listbox" hidden></div>
+      <div id="chips"></div>
+      <textarea id="text" rows="1" aria-label="メッセージ" placeholder="依頼を入力　@ でファイル、/ でコマンド" autofocus></textarea>
+      <div class="bar">
+        <button type="button" class="icon" id="attach" title="資料を追加" aria-label="資料を追加"><i data-icon="plus"></i></button>
+        <input type="file" id="picker" multiple hidden>
+        <button type="button" class="quiet" id="mode" title="権限モード (Ctrl+Shift+M)"></button>
+        <button type="button" class="quiet" id="think" aria-pressed="false" title="回答の前に考える時間を取ります">じっくり考える</button>
+        <span class="grow"></span>
+        <span id="context" title="使用中の文脈。80%で古い会話を自動で要約します"></span>
+        <button id="go" class="icon solid"></button>
+      </div>
+    </form>
+    <div id="place">
+      <button class="quiet" id="folder"></button>
+      <span class="grow"></span>
+      <button class="quiet" id="browse"><i data-icon="file"></i>ファイル</button>
+      <button class="quiet" id="reveal"><i data-icon="right"></i>エクスプローラーで開く</button>
+    </div>
+  </div>
+</main>
+<aside id="pane" aria-label="変更とファイル" hidden>
+  <div id="grip" role="separator" aria-orientation="vertical" aria-label="幅を変更"></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-changes">変更</button><button role="tab" id="tab-files">ファイル</button>
+    <span class="grow"></span>
+    <button class="icon" id="close-pane" title="閉じる" aria-label="閉じる"><i data-icon="close"></i></button>
+  </div>
+  <div id="pane-body"></div>
+</aside>
+<dialog id="palette" aria-label="コマンドパレット"><input id="palette-input" placeholder="コマンド、セッション、ファイルを検索" aria-label="検索"><div id="palette-list" role="listbox"></div></dialog>
+<dialog id="keys" aria-label="ショートカット"></dialog>
+<script src="app.js"></script>
+</body>
+</html>

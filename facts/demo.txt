@@ -1,0 +1,7 @@
+# Fictional office facts for verifying Engramer memory. One `question ||| answer` per line.
+What color is the access badge for office 042? ||| The access badge for office 042 is pale green.
+What color is the access badge for office 117? ||| The access badge for office 117 is amber.
+What is the Wi-Fi network name for the Sapporo lab? ||| The Wi-Fi network name for the Sapporo lab is Kestrel-7.
+Who is the facilities contact for the Nagoya office? ||| The facilities contact for the Nagoya office is Mika Tanabe.
+札幌ラボのWi-Fi名は？ ||| 札幌ラボのWi-Fi名は Kestrel-7 です。
+名古屋オフィスの施設担当者は？ ||| 名古屋オフィスの施設担当者は 田辺 美香 です。

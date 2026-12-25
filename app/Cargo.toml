@@ -1,0 +1,27 @@
+[package]
+name = "dory"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+encoding_rs = "0.8.44"
+libloading = "0.9.1"
+pdf-extract = "0.12.1"
+regex = "1.13.2"
+rfd = "0.18.0"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+similar = "3.3.0"
+tao = "0.38.0"
+unicode-normalization = "0.1.26"
+windows-sys = { version = "0.101.0", features = ["Win32_UI_Shell", "Win32_UI_WindowsAndMessaging", "Win32_System_Threading", "Win32_System_SystemInformation", "Win32_Foundation", "Win32_Security", "Win32_System_JobObjects"] }
+wry = "0.58.2"
+zip = { version = "9.10.1", default-features = false, features = ["deflate"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+[build-dependencies]
+winresource = "0.1.34"

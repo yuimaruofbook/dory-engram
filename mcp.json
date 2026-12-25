@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "obscura": {
+      "command": "obscura",
+      "args": ["mcp", "--slim"],
+      "autoApprove": ["browser_snapshot", "browser_markdown", "browser_wait_for", "browser_close"],
+      "disabledTools": ["browser_screenshot"]
+    }
+  }
+}

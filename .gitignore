@@ -1,0 +1,16 @@
+# built here
+/Dory.exe
+/bin/
+/dist/
+app/target/
+# local build location
+app/.cargo/
+# models are downloaded separately
+/models/
+*.gguf
+*.part
+*.log
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
